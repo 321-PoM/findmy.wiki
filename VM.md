@@ -1,11 +1,14 @@
-# Cloud VM: Oracle Cloud Instance (the "OCI")
+# Cloud VM: Azure VM
 
-> - Instance has a Public IP assigned
-> - Internet Gateway
-> - Routing rule including this IGW
-> - Security list or Network Security Group opening necessary ports or protocols.
+## Scaling
+- With initial investigation, we decided not to run multiple VM instances, and run single instance.
+    - We don't require heavy computational power.
+    - We will not need horizontal scaling (scale out).
+- Vertical scaling in Azure is easy.
+    - [Change the size of a virtual machine](https://learn.microsoft.com/en-us/azure/virtual-machines/resize-vm?tabs=portal)
 
-## OS
+## SKU
+- For now, we will use 
 
 Canonical Ubuntu 22.04
 This was the latest LTS version available on Oracle Cloud instance image
