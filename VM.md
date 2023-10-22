@@ -32,13 +32,6 @@ Request Junsu for ssh public key.
 
 ### Packages
 
-- Install Python
-- Install PostgresSQL
-
-### IP Address
-
-Assigned reserved IP address
-
 ### Security
 
 #### Firewall (os level)
@@ -65,9 +58,3 @@ Using `ufg` to manage firewall.
 - Added an ingress rule for port 22 (ssh)
 - New ingress rule for PostgreSQL, port 5432
 - Configure Internet Gateway and Route table
-
-#### SSH
-
-I created new `ed25519` ssh-key
-`ssh -i /{PATH_TO_.SSH_KEY}/id_ed25519 ubuntu@XXX.X.XXX.XXX`
-Note that `ubuntu` is the default user name for OCI
