@@ -30,35 +30,37 @@ Request Junsu for ssh public key.
 
 ---
 
-{TODO below}
-
 ## Setup
+
+### Environment
+- Installed MySQL 
 
 ### Packages
 
 ### Security
 
-#### Firewall (os level)
+#### Firewall (os-level)
 
 - Check firewall status
 
-  > `firewall-cmd --list-all`
+  > `sudo firewall-cmd --list-all`
 
-- Open port 5432 for the PostgreSQL
+- Open port 3306 for the MySQL
 
-  > `firewall-cmd --permanent --add-port=5432/tcp`
+  > `sudo firewall-cmd --permanent --add-port=3306/tcp`
 
 - Reload
-  > `firewall-cmd --reload`
+  > `sudo firewall-cmd --reload`
 
 ### Firewall
 
 Using `ufg` to manage firewall.
 
-- Allow port 5432
+- Allow port 3306
+    > `sudo ufw allow 3306/tcp`
 
-#### VNIC / Subnet
+#### VNET
 
 - Added an ingress rule for port 22 (ssh)
-- New ingress rule for PostgreSQL, port 5432
+- New ingress rule for MySQL, port 3306
 - Configure Internet Gateway and Route table
