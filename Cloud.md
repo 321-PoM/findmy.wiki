@@ -12,5 +12,5 @@ Use subscription `CPEN321-Penguins-of-Madagascar`
 Use resource group `findmy-rg`
 
 ## Budget
-Max. CA$100. No negotiation.           
-Please monitor our [Budgets](https://portal.azure.com/#@mjuliaeceubc.onmicrosoft.com/resource/subscriptions/d7d6e4bd-173e-4c56-b42a-2c6798b877a4/budgets)
+- Max. CA$100. No negotiation.           
+- Please monitor our [Budgets](https://portal.azure.com/#@mjuliaeceubc.onmicrosoft.com/resource/subscriptions/d7d6e4bd-173e-4c56-b42a-2c6798b877a4/budgets)
