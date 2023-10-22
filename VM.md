@@ -13,6 +13,11 @@
 ## SKU
 - For now, we will use `Standard_B1s` ([US$7.59/Month](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes-b-series-burstable))    
 
+## Disk
+- For now, Image default (30GiB)
+
+## Connect
+
 ## Setup
 
 ### Packages
