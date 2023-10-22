@@ -59,8 +59,10 @@ Using `ufg` to manage firewall.
 - Allow port 3306
     > `sudo ufw allow 3306/tcp`
 
-#### VNET
+#### Virtual network
+VM is under vnet `findmy-vm-vnet`
 
-- Added an ingress rule for port 22 (ssh)
-- New ingress rule for MySQL, port 3306
+- Added an inbound rule for 
+    - port 22 (ssh)
+    - port 3306 (MySQL)
 - Configure Internet Gateway and Route table
