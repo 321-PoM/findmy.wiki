@@ -24,6 +24,10 @@ Request Junsu.
 ### SSH
 Request Junsu for ssh public key.
 
+> _**Notes:**_              
+> - Make sure to move your public key to `.ssh` keys folder.
+> - Make sure to configure your public key permission level. e.g. `chmod 0700 $HOME/.ssh/findmy-vm_key.pem`
+
 ## Setup
 
 ### Packages
