@@ -1,5 +1,8 @@
 # Cloud VM: Azure VM
-
+- Name: `findmy-vm`
+- Region: West US 2
+- OS: Ubuntu Server 22.04 LTS x64
+  
 ## Scaling
 - With initial investigation, we decided not to run multiple VM instances, and run single instance.
     - We don't require heavy computational power.
@@ -8,10 +11,7 @@
     - [Change the size of a virtual machine](https://learn.microsoft.com/en-us/azure/virtual-machines/resize-vm?tabs=portal)
 
 ## SKU
-- For now, we will use 
-
-Canonical Ubuntu 22.04
-This was the latest LTS version available on Oracle Cloud instance image
+- For now, we will use `Standard_B1s` ([US$7.59/Month](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes-b-series-burstable))    
 
 ## Setup
 
