@@ -1,3 +1,1 @@
-# Architecture
-
-## VM
+# VM
