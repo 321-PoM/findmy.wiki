@@ -18,6 +18,12 @@
 
 ## Connect
 
+### Public IP
+Request Junsu.
+
+### SSH
+Request Junsu for ssh public key.
+
 ## Setup
 
 ### Packages
