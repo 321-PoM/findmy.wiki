@@ -1,2 +1,3 @@
 # [VM](https://github.com/321-PoM/findmy/wiki/VM)
-# [Modules](https://github.com/321-PoM/findmy/wiki/Modules)
+# [Frontend](https://github.com/321-PoM/findmy/wiki/Frontend)
+# [Backend](https://github.com/321-PoM/findmy/wiki/Backend)
