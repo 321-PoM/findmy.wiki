@@ -1,4 +1,4 @@
-# Running frontend on your local machine
+<!-- # Running frontend on your local machine
 
 Currently, we are using React for our frontend.
 
@@ -20,4 +20,4 @@ After cloning the repo, follow these steps:
 ## Verification
 
 We are fetching `total student money saved` from our database on start-up.
-So, if you can see a value of `total student money saved`, it is safe to assume that this frontend successfully connected and interacted with the backend.
+So, if you can see a value of `total student money saved`, it is safe to assume that this frontend successfully connected and interacted with the backend. -->

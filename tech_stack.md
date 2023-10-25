@@ -1,4 +1,4 @@
-# Tech Stack
+<!-- # Tech Stack
 
 ## Backend
 
@@ -24,4 +24,4 @@ FastAPI
 
 React
 
-- Never used React before. I always interested and want to practice.
+- Never used React before. I always interested and want to practice. -->

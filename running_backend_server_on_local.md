@@ -1,4 +1,4 @@
-# Running the backend server on your local machine
+<!-- # Running the backend server on your local machine
 
 > When developing, it can be beneficial to operate the Unofficial Transcript Generator (UTG) server locally. 
 > Meanwhile, consider utilizing the existing PostgreSQL database housed on the Oracle Cloud Virtual Machine to avoid too much overhead.
@@ -50,4 +50,4 @@
 These are pure pain.
 I should write wikis for this.
 
-Contact Junsu if there are any issues.
+Contact Junsu if there are any issues. -->
