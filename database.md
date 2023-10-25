@@ -3,6 +3,9 @@
 ## Operation
 - May need process management later. Works for now.
 
+## ORM
+[Prisma](https://github.com/prisma/prisma)
+
 ## Port
 Running on port 3306.
 

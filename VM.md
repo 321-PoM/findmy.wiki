@@ -40,6 +40,7 @@ Request Junsu for ssh public key.
 ### Security
 
 #### Firewall (os-level)
+(**Deprecated**)
 
 - Check firewall status
 
@@ -54,8 +55,8 @@ Request Junsu for ssh public key.
 
 ### Firewall
 
-Using `ufg` to manage firewall.
-
+Using `ufw` to manage firewall.
+- To check status: `sudo ufw status``
 - Allow port 3306
     > `sudo ufw allow 3306/tcp`
 
