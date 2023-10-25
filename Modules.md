@@ -24,9 +24,14 @@ We should consider the model-side to be a complete wrapper for the databases, al
     - Price
     
 - Rating (Attribute of PoI, but complex enough to be its own model)
-- User
+- User (Super)
     - MapBux
     - Google Account (Contains UUID)
+    - Bio
+    - Username
+- FreeUser (Inherited)
+- PremiumUser (Inherited)
+    - Friends (should also be PremiumUser)
 
 - Transaction
 
