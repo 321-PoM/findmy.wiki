@@ -5,15 +5,17 @@
 ## User
 ### User Object
 ```
-{
-    userid: string,
-    reliabilityScore: int,
-    premiumStatus: bool,
-    metadata: {
-        biography: string,
-        avatar: string,     // link to image?
-        ...
-    }
+model User {
+  id               Int      @id @default(autoincrement())
+  avatar           String   @db.VarChar(255)
+  biography        String   @db.VarChar(255)
+  reliabilityScore Int
+  premiumStatus    Boolean  @default(false)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+  isActive         Boolean  @default(true)
+  isDeleted        Boolean  @default(false)
+  poi              poi[]
 }
 ```
 - Use userid to query for a user's wallet and friends list
@@ -130,18 +132,31 @@ returns: {
 ## POI
 ### POI Object
 ```
-{
-    poiid: string,
-    latlng: {long, long},
-    rating: int,            // 1 to 100
-    category: string        // toilet, microwave, etc
-    status: string          // unlisted, verfied, private
-    ownerid: string        // userid or owned by devs
-    metadata: {
-        description: string
-        images: string      // link to storage of images?
-        ...
-    }
+model Image {
+  id    Int    @id @default(autoincrement())
+  url   String
+  poi   poi    @relation(fields: [poiId], references: [id])
+  poiId Int
+}
+
+enum PoiStatus {
+  unlisted
+  verfied
+  private
+}
+
+model poi {
+  id          Int       @id @default(autoincrement())
+  latitude    String    @db.VarChar(31)
+  longitudes  String    @db.VarChar(31)
+  category    String    @db.VarChar(255)
+  status      PoiStatus
+  description String    @db.VarChar(255)
+  image       Image[]
+  owner       User      @relation(fields: [ownerId], references: [id])
+  ownerId     Int
+  rating      Int
+  isDeleted   Boolean   @default(false)
 }
 ```
 - Not sure how the data lake works but I'm assuming kinda like S3 bucket style (where you can use a link to grab the stored item?)
