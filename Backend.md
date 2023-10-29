@@ -227,9 +227,62 @@ returns: {
 - delete a poi
 
 ## Market
-### Listing Object
+### Listing Methods
+`GET /market`
 ```
-{
+param: {
+
+}
+returns: {
 
 }
 ```
+- similar to get POI, I'm not sure how the filtering will work
+
+`POST /market`
+```
+param: {
+    poiid: 'string',
+    minprice: int,              // required
+    maxprice: int,              // optional
+    userid: 'string'            // required - owner of listing
+}
+returns: {
+    success: true               // or err
+}
+```
+- creates a listing of a poi on the marketplace
+- maxprice is the buyout price
+- status will be set to open upon creation of listing
+
+`POST /market`
+```
+param: {
+    poiid: 'string'             // functions effectively as a listing id
+    input: {
+        ...                     // any field with new input will be updated
+                                // any field without new input remains unchanged
+    }
+}
+returns: {
+    success: true               // or err
+}
+```
+- do not update status with this call
+- update price or listing description
+
+`DELETE /market`
+```
+param: {
+    poiid: 'string'
+    newstat: 'string'           // update to sold or closed
+                                // if sold, backend will ensure poi transfers user
+    newowner: 'string'          // poiid of new owner, required if newstat == sold
+}
+returns: {
+    newowner: 'string'          // poiid of new owner
+    success: true               // or err
+}
+```
+- closes a listing
+- can be successful listing sold, or listing removed
