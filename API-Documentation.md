@@ -10,6 +10,13 @@
 - User ID is specified by the URI parameter 
     - E.g., "GET {findmy}/user/12345"
 
+**`GET /rscore/:userId`**
+- Gets the user reliability score associated with the user specified by user ID
+- User ID is specified by the URI parameter
+    - E.g., "GET {findmy}/rscore/12345"
+- Returns a score within [0, 100]
+
+
 **`POST /user`**
 - Creates a user with specified metadata
 - User data (information) is specified by the request body
@@ -69,4 +76,41 @@
 - User ID is specified by the URI parameter
     - E.g., "DELETE {findmy}/poi/12345"
 
+## Reviews (Ratings)
+**`GET /reviews/:searchBy/:id`**
+- Lists all reviews specified by `searchBy` and `id`
+- `searchBy` is either `poi` or `user`
+    - When `poi`, `id` defines the POI ID, and lists all reviews associated with that POI ID
+    - When `user`, `id` defines the user ID, and lists all reviews associated with that user ID
+- E.g., "GET {findmy}/reviews/poi/123" lists all reviews for POI 123
+
+**`GET /review/:poiId/:userId`**
+- Gets the review specified by `poiId` and `userId`
+- `poiId` defines the associated POI and `userID` defines the associated user that left the review
+- Essentially, there should be at most one review returned, as a user should not be able to leave multiple reviews on the same POI
+- E.g., "GET {findmy}/review/123/12345" will return the review on POI 123 by user 12345, if it exists
+
+**`POST /review/:poiId`**
+- Creates a review of the POI specified by the `poiId` with the review data (information) specified by the request body
+- `poiId` defines the associated POI
+- Review data (information) is specified by request body
+    - E.g., JSON object of review (see [review object](https://github.com/321-PoM/findmy/wiki/Backend#review-object)) as the body of the request
+    - All fields should be present (even ID) for sanity when creating a new review; however, these are the default values
+        - createdAt: `Now()`
+        - isDeleted `False` 
+
+**`PUT /review/:poiId/:userId`**
+- Updates an existing review specified by `poiId` with a specified `userId`
+- POI ID and user ID are specified by the URI parameter
+- Updated fields are specified by the request body
+    - E.g., "PUT {findmy}/review/123/12345", `Request.body` = `{rating: 5}` 
+
+**`DELETE /review/:poiId/:userId`**
+- Deletes an existing review specified by `poiId` with a specified `userId`
+- POI ID and user ID are specified by the URI parameter
+- E.g., "DELETE {findmy}/review/123/12345"
+
+## Marketplace
+**`GET /markets`**
+- Gets 
 
