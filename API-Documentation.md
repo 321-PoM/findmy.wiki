@@ -45,9 +45,9 @@
 
 **`GET /filteredPois/:longitude/:latitude/:poiType/:distance`**
 - Gets all filtered (same category) POIs within a distance (i.e, radius) from the specified longitude and latitude
-    - Longitude and latitude are in decimal degrees, that is, it is in +/- and not N/S, W/E.
-    - poiType defines the category the POI should be in, such as `microwave` or `bathroom`
-    - distance is the radius at which you want POIs that are inclusive of that range, in meters
+    - `Longitude` and `latitude` are in decimal degrees, that is, it is in +/- and not N/S, W/E.
+    - `poiType` defines the category the POI should be in, such as `microwave` or `bathroom`
+    - `distance` is the radius at which you want POIs that are inclusive of that range, in meters
     - E.g., "GET {findmy}/filteredPois/12.434/154.2314/microwave/500" finds the microwave POIs within 500m from the specified longitude, latitude
 
 **`POST /poi`**
