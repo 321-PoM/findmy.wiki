@@ -240,6 +240,21 @@ model review {
 }
 ```
 ## Market
+### Market Object
+```
+model Market {
+  id        Int      @id @default(autoincrement())
+  name      String   @db.VarChar(255)
+  price     Float
+  seller    User     @relation(fields: [sellerId], references: [id])
+  sellerId  Int
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  isActive  Boolean  @default(true)
+  isDeleted Boolean  @default(false)
+}
+
+```
 ### Listing Methods
 `GET /market`
 ```
