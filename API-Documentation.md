@@ -112,5 +112,30 @@
 
 ## Marketplace
 **`GET /markets`**
-- Gets 
+- Lists all markets (marketplace listings) in the database that are not `isDeleted`
+- No request parameter or body is required
 
+**`GET /market/:marketID`**
+- Gets a single market specified by the `marketId`
+- `marketId` is specified by the URI parameter
+- E.g., "GET {findmy}/market/12345"
+
+**`POST /market`**
+- Creates a market with specified metadata
+- Market data (information) is specified by request body
+    - E.g., JSON object of market (see [Market object](https://github.com/321-PoM/findmy/wiki/Backend#market-object)) as the body of the request
+    - All fields should be present (except ID) for sanity when creating a new market; however, these are the default values
+        - createdAt `Now()`
+        - isActive `True`
+        - isDeleted `False`
+
+**`PUT /market/:marketId`**
+- Updates an existing market specified by `marketId`
+- Market ID is specified by the URI parameter
+- Updated fields are specified by the request body
+    - E.g., "PUT {findmy}/market/123", `Request.body` = `{price: 25.3}`
+
+ **`DELETE /market/:marketId`**
+- Deletes an existing market specified by `marketId`
+- Market ID is specified by the URI parameter
+- E.g., "DELETE {findmy}/market/123"
