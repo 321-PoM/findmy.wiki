@@ -226,6 +226,19 @@ returns: {
 ```
 - delete a poi
 
+## Review
+### Review Object
+```
+model review {
+  userId           Int       @id @default(autoincrement())
+  poiId            Int       @id @default(autoincrement())
+  rating           Int
+  description      String    @db.VarChar(255)
+  reliabilityScore Int
+  createdAt        DateTime  @default(now())
+  isDeleted        Boolean   @default(false)
+}
+```
 ## Market
 ### Listing Methods
 `GET /market`
