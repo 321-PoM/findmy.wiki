@@ -21,4 +21,4 @@ Using [Azure Blob Storage](https://azure.microsoft.com/en-us/products/storage/bl
 ### Blob Storage
 - **Name:** `findmyblobstorage`
 - **Redundancy:** Locally-redundant storage (LRS)
-- **Resource group:** findmy-rg
+- **Resource group:** `findmy-rg`
